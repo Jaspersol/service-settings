@@ -212,6 +212,7 @@ function showmodelJsAdd() {
     myModal.style.display = 'flex'
     nodeNameInput.value = ''
     serviceNameInput.value = ''
+    nodeNameInput.focus()
   })
 
   cancelBtn.addEventListener('click', function () {
@@ -284,6 +285,12 @@ function showmodelJsAdd() {
   myModal.addEventListener('click', function (e) {
     if (e.target === myModal) {
       myModal.style.display = 'none'
+    }
+  })
+  myModal.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      myModal.style.display = 'none'
+      add.focus()
     }
   })
 }

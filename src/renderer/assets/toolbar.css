@@ -84,7 +84,7 @@
 .titlebar-tool:hover {
   color: var(--accent-ink);
   background: var(--accent-bg);
-  border-color: rgba(76, 111, 255, 0.28);
+  border-color: rgba(37, 99, 235, 0.28);
 }
 
 /* 检查更新：有新版时右上角显示红点 */
@@ -107,11 +107,11 @@
 .titlebar-tool-edit {
   color: var(--accent-ink);
   background: var(--accent-bg);
-  border-color: rgba(76, 111, 255, 0.2);
+  border-color: rgba(37, 99, 235, 0.24);
 }
 .titlebar-tool-edit.is-active {
-  background: #e0e7ff;
-  border-color: rgba(76, 111, 255, 0.42);
+  background: var(--accent-bg-hover);
+  border-color: rgba(37, 99, 235, 0.42);
 }
 
 .titlebar-btn {
@@ -140,13 +140,19 @@
 }
 
 .titlebar-btn:hover {
-  background: #f2f4f8;
+  background: var(--surface-soft);
   color: var(--ink);
 }
 
 .titlebar-btn-close:hover {
   background: var(--danger-bg);
   color: var(--danger);
+}
+
+@media (prefers-color-scheme: dark) {
+  .titlebar-btn:hover {
+    background: var(--line);
+  }
 }
 
 /* ---------- 编辑模式：加号卡片与删除叉号只在此模式出现 ---------- */
